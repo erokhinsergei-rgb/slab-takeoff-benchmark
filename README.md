@@ -305,5 +305,6 @@ John Fritsch, Eric Jenior, Andrew Lallathin, Brent Schrieffer, Adam Smith, Sara 
 
 ## License
 
-© 2026 Sergei Erokhin. All rights reserved. This repository is a portfolio sample; see
-[LICENSE](LICENSE). The HABS drawings are not mine and are not covered by it.
+© 2026 Sergei Erokhin. All rights reserved. This repository is a portfolio sample. You may
+download and run it for review and evaluation purposes; see [LICENSE](LICENSE). The HABS drawings are not
+mine and are not covered by it.
