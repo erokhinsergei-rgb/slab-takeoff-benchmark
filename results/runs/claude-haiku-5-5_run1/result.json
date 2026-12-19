@@ -1,0 +1,65 @@
+{
+  "run": "claude-haiku-5-5_run1",
+  "model": "claude-haiku-5-5",
+  "number": 1,
+  "status": "scored",
+  "outcome": "finished",
+  "turns": 5,
+  "minutes": 5.47,
+  "cost_usd": 0.1236,
+  "models": [
+    "claude-haiku-5-5"
+  ],
+  "cli_version": "2.1.294",
+  "answered": true,
+  "score": 0.0,
+  "area_score": 0.6876687286099994,
+  "mape": 0.2469271935024488,
+  "mean_iou": 0.686106558901004,
+  "levels": {
+    "0": {
+      "gold_sqft": 286.83,
+      "pred_sqft": 244.7,
+      "drawn_sqft": 244.96,
+      "error": -0.14688142802356796,
+      "iou": 0.8069375730950308,
+      "outline_ok": false,
+      "consistent": true,
+      "area_points": 0.0,
+      "points": 0.0
+    },
+    "1": {
+      "gold_sqft": 1881.72,
+      "pred_sqft": 1703.9,
+      "drawn_sqft": 1705.67,
+      "error": -0.09449865017112001,
+      "iou": 0.7498121757388447,
+      "outline_ok": false,
+      "consistent": true,
+      "area_points": 0.6876687286099994,
+      "points": 0.0
+    },
+    "2": {
+      "gold_sqft": 1294.14,
+      "pred_sqft": 736.0,
+      "drawn_sqft": 736.78,
+      "error": -0.4312825505741265,
+      "iou": 0.5637166148196,
+      "outline_ok": false,
+      "consistent": true,
+      "area_points": 0.0,
+      "points": 0.0
+    },
+    "3": {
+      "gold_sqft": 429.08,
+      "pred_sqft": 293.9,
+      "drawn_sqft": 294.2,
+      "error": -0.31504614524098074,
+      "iou": 0.6239598719505405,
+      "outline_ok": false,
+      "consistent": true,
+      "area_points": 0.0,
+      "points": 0.0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[project]
+name = "fallingwater-takeoff"
+version = "1.0.0"
+description = "Net enclosed floor area of Fallingwater from HABS drawings: a takeoff benchmark for Claude models"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3",
+    "numpy>=2.0",
+    "pillow>=11.0",
+    "shapely>=2.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

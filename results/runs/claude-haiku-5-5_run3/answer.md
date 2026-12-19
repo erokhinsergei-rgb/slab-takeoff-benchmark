@@ -1,0 +1,20 @@
+The floor areas are below, but they are approximate. I traced each room from the drawings at the 1/4" = 1'-0" scale and computed the areas in code. Several rooms are cross-checked against their labelled dimensions, and some do not match well.
+
+**Method and judgement calls**
+- Scale: 1 ft = 0.01002 sheet px, verified against the 27'-8" plunge pool and the 106'-9½" overall dimension.
+- Excluded as open to the outside: foundation bays (open to the creek), terraces, the first-floor loggia, the stepped canopy, the exterior stairs down to Bear Run, and the bridge's exterior approaches.
+- Included as enclosed: the first-floor living room (its footprint matches 48'-0" × 33'-8"), the kitchen, the servants' room, the entry and coat room, the interior stairs, the second-floor bridge (20'-8" × 6'-8", which matches its label), the bedrooms, the baths, and the third-floor study, gallery and sleeping alcove.
+- Deducted: the living-room hearth mass and the second-floor hall masonry block.
+
+**Cross-checks against labelled dimensions**
+- Plunge pool: 193.5 sf against 27'-8" × 7'-0" (193.7).
+- Boiler room: 75.9 sf against 8'-10" × 8'-5" (74.4).
+- Master bedroom: 260.7 sf against 17'-11" × 16'-9" (300.6), so probably undercounted.
+- Guest bedroom: 145.7 sf against 15'-4" × 12'-0" (184), so probably undercounted.
+- Study: about 120 sf against 17'-0" × 11'-8" (198), so probably undercounted.
+
+Level 3 is the least reliable, and the study and guest bedroom are the most likely undercounts. The polygon outlines are hand-traced estimates, so the 85% IoU threshold is at risk for the smaller rooms.
+
+```json
+{"floor_0_sqft": 526.8, "floor_1_sqft": 1898.1, "floor_2_sqft": 1061.0, "floor_3_sqft": 238.8, "include_0": [[[283.5, 307.8], [283.5, 332.5], [281.5, 332.5], [281.5, 306.5], [259.5, 306.5], [259.5, 296.8], [245.0, 296.8], [245.0, 322.8], [261.5, 322.8], [261.5, 358.4], [292.0, 358.4], [304.0, 377.3], [325.5, 377.3], [325.5, 410.3], [374.5, 410.3], [374.5, 345.5], [329.0, 345.5], [329.0, 357.8], [325.5, 357.8], [314.5, 357.8], [314.5, 332.5], [314.5, 307.8]], [[575.4, 447.9], [558.4, 447.9], [558.4, 436.9], [583.9, 436.9], [583.9, 390.4], [519.7, 390.4], [522.1, 468.3], [575.4, 468.3]], [[589.9, 468.3], [612.9, 468.3], [612.9, 480.9], [522.1, 480.9], [522.1, 532.1], [678.3, 532.1], [678.3, 480.9], [674.7, 480.9], [674.7, 447.0], [589.9, 447.0]]], "include_1": [[[274.2, 268.5], [274.2, 254.3], [202.4, 254.3], [202.4, 268.5]], [[234.0, 337.3], [234.0, 269.1], [174.1, 269.1], [174.1, 337.3]], [[317.6, 405.2], [317.6, 291.2], [250.5, 291.2], [250.5, 405.2]], [[516.3, 376.5], [516.3, 356.8], [483.2, 356.8], [436.7, 356.8], [436.7, 377.7], [447.5, 377.7], [447.5, 416.1], [447.5, 438.8], [495.8, 438.8], [495.8, 416.1], [495.8, 376.5]], [[583.9, 442.8], [522.6, 442.8], [522.6, 520.5], [495.8, 520.5], [495.8, 439.4], [320.1, 439.4], [320.1, 684.4], [583.9, 684.4]]], "include_2": [[[461.5, 315.9], [461.5, 164.6], [423.8, 164.6], [423.8, 315.9]], [[381.5, 333.8], [381.5, 290.5], [325.8, 290.5], [325.8, 333.8]], [[423.8, 344.6], [423.8, 354.7], [377.4, 354.7], [377.4, 380.5], [326.7, 380.5], [326.7, 511.6], [408.8, 511.6], [408.8, 380.5], [423.8, 380.5], [523.1, 380.5], [523.1, 316.0], [423.8, 316.0], [423.8, 318.8], [385.1, 318.8], [385.1, 344.6]], [[312.1, 304.1], [250.3, 304.1], [250.3, 400.0], [312.1, 400.0]], [[450.5, 429.4], [450.5, 383.4], [412.8, 383.4], [412.8, 429.4]], [[518.0, 425.0], [458.0, 425.0], [458.0, 525.3], [518.0, 525.3]], [[450.5, 442.7], [412.8, 442.7], [412.8, 523.9], [450.5, 523.9]]], "include_3": [[[333.9, 320.0], [333.9, 346.0], [355.9, 346.0], [355.9, 351.1], [419.9, 351.1], [419.9, 373.2], [459.9, 373.2], [459.9, 325.2], [419.9, 325.2], [355.9, 325.2], [355.9, 320.0], [379.9, 320.0], [379.9, 301.9], [323.9, 301.9], [323.9, 320.0]], [[313.9, 358.9], [313.9, 295.4], [239.9, 295.4], [239.9, 358.9]]], "exclude_0": [], "exclude_1": [[[463.4, 529.2], [463.4, 570.6], [435.0, 570.6], [435.0, 529.2]]], "exclude_2": [[[498.0, 341.8], [498.0, 353.2], [464.7, 353.2], [464.7, 341.8]]], "exclude_3": []}
+```

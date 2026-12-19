@@ -1,0 +1,65 @@
+{
+  "run": "claude-sonnet-5-5_run4",
+  "model": "claude-sonnet-5-5",
+  "number": 4,
+  "status": "scored",
+  "outcome": "finished",
+  "turns": 9,
+  "minutes": 6.81,
+  "cost_usd": 0.9537,
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "cli_version": "2.1.294",
+  "answered": true,
+  "score": 31.175698073025234,
+  "area_score": 31.175698073025234,
+  "mape": 0.11232903233160833,
+  "mean_iou": 0.8572112541071226,
+  "levels": {
+    "0": {
+      "gold_sqft": 286.83,
+      "pred_sqft": 267.6,
+      "drawn_sqft": 266.53,
+      "error": -0.0670431963183766,
+      "iou": 0.9209739149228601,
+      "outline_ok": true,
+      "consistent": true,
+      "area_points": 4.119600460202926,
+      "points": 4.119600460202926
+    },
+    "1": {
+      "gold_sqft": 1881.72,
+      "pred_sqft": 1724.5,
+      "drawn_sqft": 1717.59,
+      "error": -0.08355121909742153,
+      "iou": 0.8976398297366429,
+      "outline_ok": true,
+      "consistent": true,
+      "area_points": 2.05609761282231,
+      "points": 2.05609761282231
+    },
+    "2": {
+      "gold_sqft": 1294.14,
+      "pred_sqft": 909.0,
+      "drawn_sqft": 905.38,
+      "error": -0.2976030414020122,
+      "iou": 0.6697280741453827,
+      "outline_ok": false,
+      "consistent": true,
+      "area_points": 0.0,
+      "points": 0.0
+    },
+    "3": {
+      "gold_sqft": 429.08,
+      "pred_sqft": 428.6,
+      "drawn_sqft": 426.88,
+      "error": -0.0011186725086230105,
+      "iou": 0.9405031976236049,
+      "outline_ok": true,
+      "consistent": true,
+      "area_points": 25.0,
+      "points": 25.0
+    }
+  }
+}
